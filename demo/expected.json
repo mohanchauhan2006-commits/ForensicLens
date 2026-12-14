@@ -1,0 +1,90 @@
+{
+  "bay.jpg": {
+    "size": 37826,
+    "sha256": "249c6ec11b0af3d65f97da96669c869f54a157fbebdb26dc39824008c230fea7",
+    "sha512": "b8385831908a2188f05e72f3b06d1dfa8767f08fa8f34bf97ef9b41f397a2b5b0f292ce454772d446d26614706889ac1ff0c94878a95e07a614618f778847282",
+    "metadata": {
+      "Width": 960,
+      "Height": 540,
+      "Mode": "RGB",
+      "DateTime": "2025:04:12 09:15:00",
+      "Make": "Orion Simulator"
+    }
+  },
+  "bay-copy.jpg": {
+    "size": 37826,
+    "sha256": "249c6ec11b0af3d65f97da96669c869f54a157fbebdb26dc39824008c230fea7",
+    "sha512": "b8385831908a2188f05e72f3b06d1dfa8767f08fa8f34bf97ef9b41f397a2b5b0f292ce454772d446d26614706889ac1ff0c94878a95e07a614618f778847282",
+    "metadata": {
+      "Width": 960,
+      "Height": 540,
+      "Mode": "RGB",
+      "DateTime": "2025:04:12 09:15:00",
+      "Make": "Orion Simulator"
+    }
+  },
+  "layout.png": {
+    "size": 15807,
+    "sha256": "c350ab2c800fa232ea2befc8bc7c2f0ae5d848b4b62d403ea31fff7611dededa",
+    "sha512": "9aa938a2721a70bc4389d27c8bb338a1e72ad5c6e4c4c4df5521c11b048fa905e9f9d61bc3323ca5827adf2435612f3ad97216e86af5a8cb98bca83065b7f74e",
+    "metadata": {
+      "Width": 960,
+      "Height": 540,
+      "Mode": "RGB",
+      "DateTime": "2025:04:12 09:15:00",
+      "Make": "Orion Simulator"
+    }
+  },
+  "receipt.pdf": {
+    "size": 1623,
+    "sha256": "12465683172b98a3d288037547284b9eba6c826d6076213b76c920100206ecb8",
+    "sha512": "b179c7a4bb4f7ff5bf738f2eb5b1a9762f4d34f6718425785eaad079da5096a7ab341aa26fe07228762e8ff5fc4378ab1b72fc6d8e440b544fd79b11e1d58d59",
+    "metadata": {
+      "Pages": 1,
+      "Title": "Receipt",
+      "Author": "Orion Training Lab",
+      "Subject": "unspecified",
+      "Creator": "anonymous",
+      "Producer": "ReportLab PDF Library - (opensource)",
+      "CreationDate": "D:20000101000000+00'00'",
+      "ModDate": "D:20000101000000+00'00'",
+      "Keywords": ""
+    }
+  },
+  "handover.pdf": {
+    "size": 1643,
+    "sha256": "505bf76cb97aa1907dc240fb522f9c67aa70f41cac5280c8fe2037ff0bd5ab8b",
+    "sha512": "6bd39b86fdb8bd651a02e3ba08c558bdbea5f70e8478f59b85ce6fed809f50d5651f736686795f643db3022a8856b3db2903383ba836bad4a25e3f918eb0c0fa",
+    "metadata": {
+      "Pages": 1,
+      "Title": "Handover",
+      "Author": "Orion Training Lab",
+      "Subject": "unspecified",
+      "Creator": "anonymous",
+      "Producer": "ReportLab PDF Library - (opensource)",
+      "CreationDate": "D:20000101000000+00'00'",
+      "ModDate": "D:20000101000000+00'00'",
+      "Keywords": ""
+    }
+  },
+  "note.txt": {
+    "size": 33,
+    "sha256": "e4274d82e7f34bf43cec979e548235e35d5bf7a4c9a11618426a3de0181ee03a",
+    "sha512": "1effcf0ddb54d3080f54a44d74f74436b8ab1ad6452135e87d6f89470cce47226c37a366acbd05f21625ae9ed40dda06323c6d0bf1aa4b23201189c282779599",
+    "metadata": {
+      "Encoding": "UTF-8",
+      "Lines": 2,
+      "Characters": 33
+    }
+  },
+  "revision.txt": {
+    "size": 33,
+    "sha256": "148ef560fe8f74a235a5aacd8ccd3b87d2f8cb12dd1bb048c63a97b3044312bc",
+    "sha512": "1606ddc68dc7ef2b020f325b04412e6f54a20f2f7b6d48d8838e7aa48126b70929bff4b994acd4b1dde5bf99267e8735fab838144ce3fc79545c1f3c3e209792",
+    "metadata": {
+      "Encoding": "UTF-8",
+      "Lines": 2,
+      "Characters": 33
+    }
+  }
+}
